@@ -1,0 +1,12 @@
+[submodule "repo-520357130"]
+	path = projects/mani-skill/ManiSkill
+	url = https://github.com/mani-skill/ManiSkill.git
+[submodule "repo-1025607181"]
+	path = projects/Sage-PhysicalAI/InternNav
+	url = https://github.com/Sage-PhysicalAI/InternNav.git
+[submodule "repo-254725341"]
+	path = projects/devendrachaplot/Neural-SLAM
+	url = https://github.com/devendrachaplot/Neural-SLAM.git
+[submodule "repo-776527409"]
+	path = projects/simpler-env/SimplerEnv
+	url = https://github.com/simpler-env/SimplerEnv.git

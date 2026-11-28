@@ -1,0 +1,33 @@
+{
+  "last_sync": "2026-11-28",
+  "projects": {
+    "520357130": {
+      "name": "mani-skill/ManiSkill",
+      "category": "机器人操作",
+      "license": "Apache-2.0",
+      "path": "projects/mani-skill/ManiSkill",
+      "revision": "62ff3a5896b4d5b4cf0ac4c8d79afe600c9404a3"
+    },
+    "1025607181": {
+      "name": "Sage-PhysicalAI/InternNav",
+      "category": "视觉导航",
+      "license": "MIT",
+      "path": "projects/Sage-PhysicalAI/InternNav",
+      "revision": "7a5c62400ac45b313d9b709c740b64191556a242"
+    },
+    "254725341": {
+      "name": "devendrachaplot/Neural-SLAM",
+      "category": "视觉导航",
+      "license": "MIT",
+      "path": "projects/devendrachaplot/Neural-SLAM",
+      "revision": "8876e1eafff5414e92d72347d89488d970a4f6b2"
+    },
+    "776527409": {
+      "name": "simpler-env/SimplerEnv",
+      "category": "机器人操作",
+      "license": "MIT",
+      "path": "projects/simpler-env/SimplerEnv",
+      "revision": "eddb5690749a1e34267807c0f7b5eede323918d7"
+    }
+  }
+}
