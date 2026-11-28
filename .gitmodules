@@ -10,3 +10,15 @@
 [submodule "repo-776527409"]
 	path = projects/simpler-env/SimplerEnv
 	url = https://github.com/simpler-env/SimplerEnv.git
+[submodule "repo-1418811275"]
+	path = projects/atlasmarkz/microduck-qwen
+	url = https://github.com/atlasmarkz/microduck-qwen.git
+[submodule "repo-1467250447"]
+	path = projects/tanbopiao/constraint-runtime
+	url = https://github.com/tanbopiao/constraint-runtime.git
+[submodule "repo-1441963965"]
+	path = projects/Garfield-kh/TinyAstral
+	url = https://github.com/Garfield-kh/TinyAstral.git
+[submodule "repo-1475064372"]
+	path = projects/nvtoan0201-swe/ai-table-tennis-robot
+	url = https://github.com/nvtoan0201-swe/ai-table-tennis-robot.git

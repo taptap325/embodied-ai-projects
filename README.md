@@ -1,11 +1,15 @@
 # 机器人具身智能开源项目
 
-最近同步于 2026-11-28（北京时间），共收录 4 个项目。仓库通过 Git 子模块保存上游项目的具体版本。
+最近同步于 2026-11-28（北京时间），共收录 8 个项目。仓库通过 Git 子模块保存上游项目的具体版本。
 
 | 方向 | 上游项目 | 许可证 | 收录版本 |
 | --- | --- | --- | --- |
+| 具身智能 | [tanbopiao/constraint-runtime](https://github.com/tanbopiao/constraint-runtime) | Apache-2.0 | [`cdb4fe77`](https://github.com/tanbopiao/constraint-runtime/commit/cdb4fe77735ac041354a039fd5ee3da9ecb167c8) |
+| 机器人学习 | [nvtoan0201-swe/ai-table-tennis-robot](https://github.com/nvtoan0201-swe/ai-table-tennis-robot) | MIT | [`a7c298dc`](https://github.com/nvtoan0201-swe/ai-table-tennis-robot/commit/a7c298dcf0d61a7b90c9383df1bea031ef1c2ece) |
+| 机器人操作 | [Garfield-kh/TinyAstral](https://github.com/Garfield-kh/TinyAstral) | Apache-2.0 | [`13bb9e32`](https://github.com/Garfield-kh/TinyAstral/commit/13bb9e322ed498cf42d7677c2e36838616e6034d) |
 | 机器人操作 | [mani-skill/ManiSkill](https://github.com/mani-skill/ManiSkill) | Apache-2.0 | [`62ff3a58`](https://github.com/mani-skill/ManiSkill/commit/62ff3a5896b4d5b4cf0ac4c8d79afe600c9404a3) |
 | 机器人操作 | [simpler-env/SimplerEnv](https://github.com/simpler-env/SimplerEnv) | MIT | [`eddb5690`](https://github.com/simpler-env/SimplerEnv/commit/eddb5690749a1e34267807c0f7b5eede323918d7) |
+| 视觉导航 | [atlasmarkz/microduck-qwen](https://github.com/atlasmarkz/microduck-qwen) | Apache-2.0 | [`3b61653d`](https://github.com/atlasmarkz/microduck-qwen/commit/3b61653d2a609ecf5dd54f27728064379f9aeb38) |
 | 视觉导航 | [devendrachaplot/Neural-SLAM](https://github.com/devendrachaplot/Neural-SLAM) | MIT | [`8876e1ea`](https://github.com/devendrachaplot/Neural-SLAM/commit/8876e1eafff5414e92d72347d89488d970a4f6b2) |
 | 视觉导航 | [Sage-PhysicalAI/InternNav](https://github.com/Sage-PhysicalAI/InternNav) | MIT | [`7a5c6240`](https://github.com/Sage-PhysicalAI/InternNav/commit/7a5c62400ac45b313d9b709c740b64191556a242) |
 

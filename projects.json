@@ -28,6 +28,34 @@
       "license": "MIT",
       "path": "projects/simpler-env/SimplerEnv",
       "revision": "eddb5690749a1e34267807c0f7b5eede323918d7"
+    },
+    "1418811275": {
+      "name": "atlasmarkz/microduck-qwen",
+      "category": "视觉导航",
+      "license": "Apache-2.0",
+      "path": "projects/atlasmarkz/microduck-qwen",
+      "revision": "3b61653d2a609ecf5dd54f27728064379f9aeb38"
+    },
+    "1467250447": {
+      "name": "tanbopiao/constraint-runtime",
+      "category": "具身智能",
+      "license": "Apache-2.0",
+      "path": "projects/tanbopiao/constraint-runtime",
+      "revision": "cdb4fe77735ac041354a039fd5ee3da9ecb167c8"
+    },
+    "1441963965": {
+      "name": "Garfield-kh/TinyAstral",
+      "category": "机器人操作",
+      "license": "Apache-2.0",
+      "path": "projects/Garfield-kh/TinyAstral",
+      "revision": "13bb9e322ed498cf42d7677c2e36838616e6034d"
+    },
+    "1475064372": {
+      "name": "nvtoan0201-swe/ai-table-tennis-robot",
+      "category": "机器人学习",
+      "license": "MIT",
+      "path": "projects/nvtoan0201-swe/ai-table-tennis-robot",
+      "revision": "a7c298dcf0d61a7b90c9383df1bea031ef1c2ece"
     }
   }
 }
