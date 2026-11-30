@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-11-28",
+  "last_sync": "2026-11-30",
   "projects": {
     "520357130": {
       "name": "mani-skill/ManiSkill",
@@ -41,21 +41,49 @@
       "category": "具身智能",
       "license": "Apache-2.0",
       "path": "projects/tanbopiao/constraint-runtime",
-      "revision": "cdb4fe77735ac041354a039fd5ee3da9ecb167c8"
+      "revision": "406eae98dc481dc55352f0b4a4fdc8ece8304522"
     },
     "1441963965": {
       "name": "Garfield-kh/TinyAstral",
       "category": "机器人操作",
       "license": "Apache-2.0",
       "path": "projects/Garfield-kh/TinyAstral",
-      "revision": "13bb9e322ed498cf42d7677c2e36838616e6034d"
+      "revision": "131d2a902a0c14088508e557fa3c4be443de5af2"
     },
     "1475064372": {
       "name": "nvtoan0201-swe/ai-table-tennis-robot",
       "category": "机器人学习",
       "license": "MIT",
       "path": "projects/nvtoan0201-swe/ai-table-tennis-robot",
-      "revision": "a7c298dcf0d61a7b90c9383df1bea031ef1c2ece"
+      "revision": "1cdac494319d8ff4768d3976b08f6502720a7a17"
+    },
+    "1458070186": {
+      "name": "FrederikHasecke/paraflex-gripper",
+      "category": "机器人学习",
+      "license": "Apache-2.0",
+      "path": "projects/FrederikHasecke/paraflex-gripper",
+      "revision": "3114a822011891da6e638c0a5554e18f3aabd296"
+    },
+    "1473702546": {
+      "name": "AmirRoshankar/DeskBuddy",
+      "category": "具身智能",
+      "license": "Apache-2.0",
+      "path": "projects/AmirRoshankar/DeskBuddy",
+      "revision": "01b756cee597a8c8d912f17727c936a586cfc4f9"
+    },
+    "1355993677": {
+      "name": "D-Robotics/robot-learning-platform",
+      "category": "机器人学习",
+      "license": "Apache-2.0",
+      "path": "projects/D-Robotics/robot-learning-platform",
+      "revision": "d53f9059d14a49815c34df70c6ad1419bb06a7ff"
+    },
+    "1477284266": {
+      "name": "radwamuhammad47/FactorDP",
+      "category": "机器人操作",
+      "license": "MIT",
+      "path": "projects/radwamuhammad47/FactorDP",
+      "revision": "2801221aa0222019fc6bc823e22e38f4f9ec7f7f"
     }
   }
 }

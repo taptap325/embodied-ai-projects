@@ -1,13 +1,17 @@
 # 机器人具身智能开源项目
 
-最近同步于 2026-11-28（北京时间），共收录 8 个项目。仓库通过 Git 子模块保存上游项目的具体版本。
+最近同步于 2026-11-30（北京时间），共收录 12 个项目。仓库通过 Git 子模块保存上游项目的具体版本。
 
 | 方向 | 上游项目 | 许可证 | 收录版本 |
 | --- | --- | --- | --- |
-| 具身智能 | [tanbopiao/constraint-runtime](https://github.com/tanbopiao/constraint-runtime) | Apache-2.0 | [`cdb4fe77`](https://github.com/tanbopiao/constraint-runtime/commit/cdb4fe77735ac041354a039fd5ee3da9ecb167c8) |
-| 机器人学习 | [nvtoan0201-swe/ai-table-tennis-robot](https://github.com/nvtoan0201-swe/ai-table-tennis-robot) | MIT | [`a7c298dc`](https://github.com/nvtoan0201-swe/ai-table-tennis-robot/commit/a7c298dcf0d61a7b90c9383df1bea031ef1c2ece) |
-| 机器人操作 | [Garfield-kh/TinyAstral](https://github.com/Garfield-kh/TinyAstral) | Apache-2.0 | [`13bb9e32`](https://github.com/Garfield-kh/TinyAstral/commit/13bb9e322ed498cf42d7677c2e36838616e6034d) |
+| 具身智能 | [AmirRoshankar/DeskBuddy](https://github.com/AmirRoshankar/DeskBuddy) | Apache-2.0 | [`01b756ce`](https://github.com/AmirRoshankar/DeskBuddy/commit/01b756cee597a8c8d912f17727c936a586cfc4f9) |
+| 具身智能 | [tanbopiao/constraint-runtime](https://github.com/tanbopiao/constraint-runtime) | Apache-2.0 | [`406eae98`](https://github.com/tanbopiao/constraint-runtime/commit/406eae98dc481dc55352f0b4a4fdc8ece8304522) |
+| 机器人学习 | [D-Robotics/robot-learning-platform](https://github.com/D-Robotics/robot-learning-platform) | Apache-2.0 | [`d53f9059`](https://github.com/D-Robotics/robot-learning-platform/commit/d53f9059d14a49815c34df70c6ad1419bb06a7ff) |
+| 机器人学习 | [FrederikHasecke/paraflex-gripper](https://github.com/FrederikHasecke/paraflex-gripper) | Apache-2.0 | [`3114a822`](https://github.com/FrederikHasecke/paraflex-gripper/commit/3114a822011891da6e638c0a5554e18f3aabd296) |
+| 机器人学习 | [nvtoan0201-swe/ai-table-tennis-robot](https://github.com/nvtoan0201-swe/ai-table-tennis-robot) | MIT | [`1cdac494`](https://github.com/nvtoan0201-swe/ai-table-tennis-robot/commit/1cdac494319d8ff4768d3976b08f6502720a7a17) |
+| 机器人操作 | [Garfield-kh/TinyAstral](https://github.com/Garfield-kh/TinyAstral) | Apache-2.0 | [`131d2a90`](https://github.com/Garfield-kh/TinyAstral/commit/131d2a902a0c14088508e557fa3c4be443de5af2) |
 | 机器人操作 | [mani-skill/ManiSkill](https://github.com/mani-skill/ManiSkill) | Apache-2.0 | [`62ff3a58`](https://github.com/mani-skill/ManiSkill/commit/62ff3a5896b4d5b4cf0ac4c8d79afe600c9404a3) |
+| 机器人操作 | [radwamuhammad47/FactorDP](https://github.com/radwamuhammad47/FactorDP) | MIT | [`2801221a`](https://github.com/radwamuhammad47/FactorDP/commit/2801221aa0222019fc6bc823e22e38f4f9ec7f7f) |
 | 机器人操作 | [simpler-env/SimplerEnv](https://github.com/simpler-env/SimplerEnv) | MIT | [`eddb5690`](https://github.com/simpler-env/SimplerEnv/commit/eddb5690749a1e34267807c0f7b5eede323918d7) |
 | 视觉导航 | [atlasmarkz/microduck-qwen](https://github.com/atlasmarkz/microduck-qwen) | Apache-2.0 | [`3b61653d`](https://github.com/atlasmarkz/microduck-qwen/commit/3b61653d2a609ecf5dd54f27728064379f9aeb38) |
 | 视觉导航 | [devendrachaplot/Neural-SLAM](https://github.com/devendrachaplot/Neural-SLAM) | MIT | [`8876e1ea`](https://github.com/devendrachaplot/Neural-SLAM/commit/8876e1eafff5414e92d72347d89488d970a4f6b2) |

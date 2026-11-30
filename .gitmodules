@@ -22,3 +22,15 @@
 [submodule "repo-1475064372"]
 	path = projects/nvtoan0201-swe/ai-table-tennis-robot
 	url = https://github.com/nvtoan0201-swe/ai-table-tennis-robot.git
+[submodule "repo-1458070186"]
+	path = projects/FrederikHasecke/paraflex-gripper
+	url = https://github.com/FrederikHasecke/paraflex-gripper.git
+[submodule "repo-1473702546"]
+	path = projects/AmirRoshankar/DeskBuddy
+	url = https://github.com/AmirRoshankar/DeskBuddy.git
+[submodule "repo-1355993677"]
+	path = projects/D-Robotics/robot-learning-platform
+	url = https://github.com/D-Robotics/robot-learning-platform.git
+[submodule "repo-1477284266"]
+	path = projects/radwamuhammad47/FactorDP
+	url = https://github.com/radwamuhammad47/FactorDP.git
