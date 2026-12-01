@@ -34,3 +34,15 @@
 [submodule "repo-1477284266"]
 	path = projects/radwamuhammad47/FactorDP
 	url = https://github.com/radwamuhammad47/FactorDP.git
+[submodule "repo-1373379799"]
+	path = projects/waltstephen/CaPtain
+	url = https://github.com/waltstephen/CaPtain.git
+[submodule "repo-852161612"]
+	path = projects/limxdynamics/limxdynamics
+	url = https://github.com/limxdynamics/limxdynamics.git
+[submodule "repo-1360788121"]
+	path = projects/Daeda1used/GraspPanda
+	url = https://github.com/Daeda1used/GraspPanda.git
+[submodule "repo-1283241150"]
+	path = projects/GrinZero/super-looi
+	url = https://github.com/GrinZero/super-looi.git

@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-11-30",
+  "last_sync": "2026-12-02",
   "projects": {
     "520357130": {
       "name": "mani-skill/ManiSkill",
@@ -39,9 +39,9 @@
     "1467250447": {
       "name": "tanbopiao/constraint-runtime",
       "category": "具身智能",
-      "license": "Apache-2.0",
+      "license": "AGPL-3.0",
       "path": "projects/tanbopiao/constraint-runtime",
-      "revision": "406eae98dc481dc55352f0b4a4fdc8ece8304522"
+      "revision": "12df83d55bc32f02c2c51363ecaa569afa9b5da7"
     },
     "1441963965": {
       "name": "Garfield-kh/TinyAstral",
@@ -62,28 +62,56 @@
       "category": "机器人学习",
       "license": "Apache-2.0",
       "path": "projects/FrederikHasecke/paraflex-gripper",
-      "revision": "3114a822011891da6e638c0a5554e18f3aabd296"
+      "revision": "1ab50db74763c2b00b6c58332df1f78316a91136"
     },
     "1473702546": {
       "name": "AmirRoshankar/DeskBuddy",
       "category": "具身智能",
       "license": "Apache-2.0",
       "path": "projects/AmirRoshankar/DeskBuddy",
-      "revision": "01b756cee597a8c8d912f17727c936a586cfc4f9"
+      "revision": "49939bacc9fb8e3f2f5dbada9c906735bb59caad"
     },
     "1355993677": {
       "name": "D-Robotics/robot-learning-platform",
       "category": "机器人学习",
       "license": "Apache-2.0",
       "path": "projects/D-Robotics/robot-learning-platform",
-      "revision": "d53f9059d14a49815c34df70c6ad1419bb06a7ff"
+      "revision": "3089e68e2a9e46d008440eabca2ace8b7a495619"
     },
     "1477284266": {
       "name": "radwamuhammad47/FactorDP",
       "category": "机器人操作",
       "license": "MIT",
       "path": "projects/radwamuhammad47/FactorDP",
-      "revision": "2801221aa0222019fc6bc823e22e38f4f9ec7f7f"
+      "revision": "65fce6c8e3590f71d68e82ced230dcd74b115929"
+    },
+    "1373379799": {
+      "name": "waltstephen/CaPtain",
+      "category": "机器人学习",
+      "license": "MIT",
+      "path": "projects/waltstephen/CaPtain",
+      "revision": "8e581c89303cd0313cda734cff4b52155960df93"
+    },
+    "852161612": {
+      "name": "limxdynamics/limxdynamics",
+      "category": "具身智能",
+      "license": "Apache-2.0",
+      "path": "projects/limxdynamics/limxdynamics",
+      "revision": "6a1bb0f46766c84c2068e5a1d35b9d8cd694e2e9"
+    },
+    "1360788121": {
+      "name": "Daeda1used/GraspPanda",
+      "category": "机器人操作",
+      "license": "Apache-2.0",
+      "path": "projects/Daeda1used/GraspPanda",
+      "revision": "538538dcf32974de039df8c1d82467b0060e1a51"
+    },
+    "1283241150": {
+      "name": "GrinZero/super-looi",
+      "category": "具身智能",
+      "license": "GPL-3.0",
+      "path": "projects/GrinZero/super-looi",
+      "revision": "6ac7f9ba1215131707958f5ef411dcadfacfc14f"
     }
   }
 }
