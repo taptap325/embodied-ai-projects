@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-02",
+  "last_sync": "2026-12-04",
   "projects": {
     "520357130": {
       "name": "mani-skill/ManiSkill",
@@ -34,14 +34,14 @@
       "category": "视觉导航",
       "license": "Apache-2.0",
       "path": "projects/atlasmarkz/microduck-qwen",
-      "revision": "3b61653d2a609ecf5dd54f27728064379f9aeb38"
+      "revision": "d56f7a51e1eb496b62eb49daad664c3e58bebcd7"
     },
     "1467250447": {
       "name": "tanbopiao/constraint-runtime",
       "category": "具身智能",
       "license": "AGPL-3.0",
       "path": "projects/tanbopiao/constraint-runtime",
-      "revision": "12df83d55bc32f02c2c51363ecaa569afa9b5da7"
+      "revision": "867fd9bc2cdc609f938e838c4398e1b81aef9e86"
     },
     "1441963965": {
       "name": "Garfield-kh/TinyAstral",
@@ -76,42 +76,70 @@
       "category": "机器人学习",
       "license": "Apache-2.0",
       "path": "projects/D-Robotics/robot-learning-platform",
-      "revision": "3089e68e2a9e46d008440eabca2ace8b7a495619"
+      "revision": "69ff971eeae994535e33851c5a65a195c01b2222"
     },
     "1477284266": {
       "name": "radwamuhammad47/FactorDP",
       "category": "机器人操作",
       "license": "MIT",
       "path": "projects/radwamuhammad47/FactorDP",
-      "revision": "65fce6c8e3590f71d68e82ced230dcd74b115929"
+      "revision": "e15bf44a0ee4bffd3660bef59c8b4f0884d290d6"
     },
     "1373379799": {
       "name": "waltstephen/CaPtain",
       "category": "机器人学习",
       "license": "MIT",
       "path": "projects/waltstephen/CaPtain",
-      "revision": "8e581c89303cd0313cda734cff4b52155960df93"
+      "revision": "1b266fe474f647aadddde095c8444f75608f704c"
     },
     "852161612": {
       "name": "limxdynamics/limxdynamics",
       "category": "具身智能",
       "license": "Apache-2.0",
       "path": "projects/limxdynamics/limxdynamics",
-      "revision": "6a1bb0f46766c84c2068e5a1d35b9d8cd694e2e9"
+      "revision": "f9dabd9de8dbda92abfc2b14a94f7e333c5984e9"
     },
     "1360788121": {
       "name": "Daeda1used/GraspPanda",
       "category": "机器人操作",
       "license": "Apache-2.0",
       "path": "projects/Daeda1used/GraspPanda",
-      "revision": "538538dcf32974de039df8c1d82467b0060e1a51"
+      "revision": "e48c4e24e8a55574608c78524c2347da098e7b71"
     },
     "1283241150": {
       "name": "GrinZero/super-looi",
       "category": "具身智能",
       "license": "GPL-3.0",
       "path": "projects/GrinZero/super-looi",
-      "revision": "6ac7f9ba1215131707958f5ef411dcadfacfc14f"
+      "revision": "2446db8ae80ed9b7452612c8a398d7462e9a2be2"
+    },
+    "1481522889": {
+      "name": "elanklatif-boop/howsure",
+      "category": "机器人学习",
+      "license": "MIT",
+      "path": "projects/elanklatif-boop/howsure",
+      "revision": "e8bb7bdd0913225235913f91ced9acbf1db96384"
+    },
+    "1408984360": {
+      "name": "Hoar012/FAR",
+      "category": "机器人操作",
+      "license": "MIT",
+      "path": "projects/Hoar012/FAR",
+      "revision": "a3d6d01c5c5adff37a8b2177a0c895b1cf27622e"
+    },
+    "1318089931": {
+      "name": "chang-xinhai/Awesome-Robot-Data-Engine",
+      "category": "机器人操作",
+      "license": "MIT",
+      "path": "projects/chang-xinhai/Awesome-Robot-Data-Engine",
+      "revision": "7e74c7ed810fdf9dcc34f2fc51c1218bb36b1fcb"
+    },
+    "1461714437": {
+      "name": "ghadinehme/RoboBuilder",
+      "category": "具身智能",
+      "license": "MIT",
+      "path": "projects/ghadinehme/RoboBuilder",
+      "revision": "5d8ebfc07a7e99ed870d1777f53cd2ef59fec84a"
     }
   }
 }

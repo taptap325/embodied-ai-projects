@@ -46,3 +46,15 @@
 [submodule "repo-1283241150"]
 	path = projects/GrinZero/super-looi
 	url = https://github.com/GrinZero/super-looi.git
+[submodule "repo-1481522889"]
+	path = projects/elanklatif-boop/howsure
+	url = https://github.com/elanklatif-boop/howsure.git
+[submodule "repo-1408984360"]
+	path = projects/Hoar012/FAR
+	url = https://github.com/Hoar012/FAR.git
+[submodule "repo-1318089931"]
+	path = projects/chang-xinhai/Awesome-Robot-Data-Engine
+	url = https://github.com/chang-xinhai/Awesome-Robot-Data-Engine.git
+[submodule "repo-1461714437"]
+	path = projects/ghadinehme/RoboBuilder
+	url = https://github.com/ghadinehme/RoboBuilder.git
