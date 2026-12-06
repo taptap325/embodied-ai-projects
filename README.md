@@ -1,24 +1,28 @@
 # 机器人具身智能开源项目
 
-最近同步于 2026-12-04（北京时间），共收录 20 个项目。仓库通过 Git 子模块保存上游项目的具体版本。
+最近同步于 2026-12-06（北京时间），共收录 24 个项目。仓库通过 Git 子模块保存上游项目的具体版本。
 
 | 方向 | 上游项目 | 许可证 | 收录版本 |
 | --- | --- | --- | --- |
+| 具身智能 | [ai4s-research/awesome-vision-language-action](https://github.com/ai4s-research/awesome-vision-language-action) | MIT | [`6cd9931c`](https://github.com/ai4s-research/awesome-vision-language-action/commit/6cd9931cd7d6c43bab25b59833d9ea922335f6b0) |
 | 具身智能 | [AmirRoshankar/DeskBuddy](https://github.com/AmirRoshankar/DeskBuddy) | Apache-2.0 | [`49939bac`](https://github.com/AmirRoshankar/DeskBuddy/commit/49939bacc9fb8e3f2f5dbada9c906735bb59caad) |
 | 具身智能 | [ghadinehme/RoboBuilder](https://github.com/ghadinehme/RoboBuilder) | MIT | [`5d8ebfc0`](https://github.com/ghadinehme/RoboBuilder/commit/5d8ebfc07a7e99ed870d1777f53cd2ef59fec84a) |
-| 具身智能 | [GrinZero/super-looi](https://github.com/GrinZero/super-looi) | GPL-3.0 | [`2446db8a`](https://github.com/GrinZero/super-looi/commit/2446db8ae80ed9b7452612c8a398d7462e9a2be2) |
-| 具身智能 | [limxdynamics/limxdynamics](https://github.com/limxdynamics/limxdynamics) | Apache-2.0 | [`f9dabd9d`](https://github.com/limxdynamics/limxdynamics/commit/f9dabd9de8dbda92abfc2b14a94f7e333c5984e9) |
-| 具身智能 | [tanbopiao/constraint-runtime](https://github.com/tanbopiao/constraint-runtime) | AGPL-3.0 | [`867fd9bc`](https://github.com/tanbopiao/constraint-runtime/commit/867fd9bc2cdc609f938e838c4398e1b81aef9e86) |
-| 机器人学习 | [D-Robotics/robot-learning-platform](https://github.com/D-Robotics/robot-learning-platform) | Apache-2.0 | [`69ff971e`](https://github.com/D-Robotics/robot-learning-platform/commit/69ff971eeae994535e33851c5a65a195c01b2222) |
-| 机器人学习 | [elanklatif-boop/howsure](https://github.com/elanklatif-boop/howsure) | MIT | [`e8bb7bdd`](https://github.com/elanklatif-boop/howsure/commit/e8bb7bdd0913225235913f91ced9acbf1db96384) |
+| 具身智能 | [GrinZero/super-looi](https://github.com/GrinZero/super-looi) | GPL-3.0 | [`4612f3b9`](https://github.com/GrinZero/super-looi/commit/4612f3b9975e486dccfdcb53666f9a76fd4dda95) |
+| 具身智能 | [limxdynamics/limxdynamics](https://github.com/limxdynamics/limxdynamics) | Apache-2.0 | [`a3b05943`](https://github.com/limxdynamics/limxdynamics/commit/a3b059439e92b93040b4675750afced3ee5d3450) |
+| 具身智能 | [tanbopiao/constraint-runtime](https://github.com/tanbopiao/constraint-runtime) | Apache-2.0 | [`06ba1896`](https://github.com/tanbopiao/constraint-runtime/commit/06ba18968b410bd498321ea7dea78fa4d46ad69a) |
+| 机器人学习 | [D-Robotics/robot-learning-platform](https://github.com/D-Robotics/robot-learning-platform) | Apache-2.0 | [`d04e66e4`](https://github.com/D-Robotics/robot-learning-platform/commit/d04e66e4875bbf431c42df76f514b26996aced18) |
+| 机器人学习 | [elanklatif-boop/howsure](https://github.com/elanklatif-boop/howsure) | MIT | [`fe32f2e4`](https://github.com/elanklatif-boop/howsure/commit/fe32f2e48565c57cdabd267474ed3df2198b22bf) |
 | 机器人学习 | [FrederikHasecke/paraflex-gripper](https://github.com/FrederikHasecke/paraflex-gripper) | Apache-2.0 | [`1ab50db7`](https://github.com/FrederikHasecke/paraflex-gripper/commit/1ab50db74763c2b00b6c58332df1f78316a91136) |
+| 机器人学习 | [josefchen/robot-wiki](https://github.com/josefchen/robot-wiki) | MIT | [`e0ab1bb3`](https://github.com/josefchen/robot-wiki/commit/e0ab1bb3cc3aab9c671b3e66c48ec25387631e03) |
 | 机器人学习 | [nvtoan0201-swe/ai-table-tennis-robot](https://github.com/nvtoan0201-swe/ai-table-tennis-robot) | MIT | [`1cdac494`](https://github.com/nvtoan0201-swe/ai-table-tennis-robot/commit/1cdac494319d8ff4768d3976b08f6502720a7a17) |
+| 机器人学习 | [studio-glhf/claim-ledger](https://github.com/studio-glhf/claim-ledger) | MIT | [`59148143`](https://github.com/studio-glhf/claim-ledger/commit/591481438b80fbd677efcbd89613fdcf830fb6dc) |
 | 机器人学习 | [waltstephen/CaPtain](https://github.com/waltstephen/CaPtain) | MIT | [`1b266fe4`](https://github.com/waltstephen/CaPtain/commit/1b266fe474f647aadddde095c8444f75608f704c) |
-| 机器人操作 | [chang-xinhai/Awesome-Robot-Data-Engine](https://github.com/chang-xinhai/Awesome-Robot-Data-Engine) | MIT | [`7e74c7ed`](https://github.com/chang-xinhai/Awesome-Robot-Data-Engine/commit/7e74c7ed810fdf9dcc34f2fc51c1218bb36b1fcb) |
-| 机器人操作 | [Daeda1used/GraspPanda](https://github.com/Daeda1used/GraspPanda) | Apache-2.0 | [`e48c4e24`](https://github.com/Daeda1used/GraspPanda/commit/e48c4e24e8a55574608c78524c2347da098e7b71) |
+| 机器人操作 | [chang-xinhai/Awesome-Robot-Data-Engine](https://github.com/chang-xinhai/Awesome-Robot-Data-Engine) | MIT | [`7aa49727`](https://github.com/chang-xinhai/Awesome-Robot-Data-Engine/commit/7aa49727bea99d84602a51b82abfcdea7ac07576) |
+| 机器人操作 | [Dr-SCV/GraspPanda](https://github.com/Dr-SCV/GraspPanda) | Apache-2.0 | [`4f33e6ef`](https://github.com/Dr-SCV/GraspPanda/commit/4f33e6eff4547707ef90f82eba6b54d61b765bff) |
 | 机器人操作 | [Garfield-kh/TinyAstral](https://github.com/Garfield-kh/TinyAstral) | Apache-2.0 | [`131d2a90`](https://github.com/Garfield-kh/TinyAstral/commit/131d2a902a0c14088508e557fa3c4be443de5af2) |
 | 机器人操作 | [Hoar012/FAR](https://github.com/Hoar012/FAR) | MIT | [`a3d6d01c`](https://github.com/Hoar012/FAR/commit/a3d6d01c5c5adff37a8b2177a0c895b1cf27622e) |
 | 机器人操作 | [mani-skill/ManiSkill](https://github.com/mani-skill/ManiSkill) | Apache-2.0 | [`62ff3a58`](https://github.com/mani-skill/ManiSkill/commit/62ff3a5896b4d5b4cf0ac4c8d79afe600c9404a3) |
+| 机器人操作 | [openAMRobot/openamr-upperbody-sw](https://github.com/openAMRobot/openamr-upperbody-sw) | MIT | [`e7537f5b`](https://github.com/openAMRobot/openamr-upperbody-sw/commit/e7537f5b88b60f9971a635537f15682d931df418) |
 | 机器人操作 | [radwamuhammad47/FactorDP](https://github.com/radwamuhammad47/FactorDP) | MIT | [`e15bf44a`](https://github.com/radwamuhammad47/FactorDP/commit/e15bf44a0ee4bffd3660bef59c8b4f0884d290d6) |
 | 机器人操作 | [simpler-env/SimplerEnv](https://github.com/simpler-env/SimplerEnv) | MIT | [`eddb5690`](https://github.com/simpler-env/SimplerEnv/commit/eddb5690749a1e34267807c0f7b5eede323918d7) |
 | 视觉导航 | [atlasmarkz/microduck-qwen](https://github.com/atlasmarkz/microduck-qwen) | Apache-2.0 | [`d56f7a51`](https://github.com/atlasmarkz/microduck-qwen/commit/d56f7a51e1eb496b62eb49daad664c3e58bebcd7) |

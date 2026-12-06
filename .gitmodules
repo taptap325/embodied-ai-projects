@@ -42,7 +42,7 @@
 	url = https://github.com/limxdynamics/limxdynamics.git
 [submodule "repo-1360788121"]
 	path = projects/Daeda1used/GraspPanda
-	url = https://github.com/Daeda1used/GraspPanda.git
+	url = https://github.com/Dr-SCV/GraspPanda.git
 [submodule "repo-1283241150"]
 	path = projects/GrinZero/super-looi
 	url = https://github.com/GrinZero/super-looi.git
@@ -58,3 +58,15 @@
 [submodule "repo-1461714437"]
 	path = projects/ghadinehme/RoboBuilder
 	url = https://github.com/ghadinehme/RoboBuilder.git
+[submodule "repo-1472471417"]
+	path = projects/studio-glhf/claim-ledger
+	url = https://github.com/studio-glhf/claim-ledger.git
+[submodule "repo-1339829568"]
+	path = projects/openAMRobot/openamr-upperbody-sw
+	url = https://github.com/openAMRobot/openamr-upperbody-sw.git
+[submodule "repo-1282986613"]
+	path = projects/ai4s-research/awesome-vision-language-action
+	url = https://github.com/ai4s-research/awesome-vision-language-action.git
+[submodule "repo-1430336553"]
+	path = projects/josefchen/robot-wiki
+	url = https://github.com/josefchen/robot-wiki.git
