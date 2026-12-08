@@ -70,3 +70,15 @@
 [submodule "repo-1430336553"]
 	path = projects/josefchen/robot-wiki
 	url = https://github.com/josefchen/robot-wiki.git
+[submodule "repo-1466782422"]
+	path = projects/tahakocp/picovla
+	url = https://github.com/tahakocp/picovla.git
+[submodule "repo-1220137659"]
+	path = projects/chang-xinhai/Awesome-Dexterous-Manipulation
+	url = https://github.com/chang-xinhai/Awesome-Dexterous-Manipulation.git
+[submodule "repo-1471470571"]
+	path = projects/KarinaKKarinaK/robotics-hackathon-singapore
+	url = https://github.com/KarinaKKarinaK/robotics-hackathon-singapore.git
+[submodule "repo-1475279782"]
+	path = projects/erliangao88-alt/new-photographs-familiar-destinations
+	url = https://github.com/erliangao88-alt/new-photographs-familiar-destinations.git

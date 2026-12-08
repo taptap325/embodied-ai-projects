@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-06",
+  "last_sync": "2026-12-08",
   "projects": {
     "520357130": {
       "name": "mani-skill/ManiSkill",
@@ -41,14 +41,14 @@
       "category": "具身智能",
       "license": "Apache-2.0",
       "path": "projects/tanbopiao/constraint-runtime",
-      "revision": "06ba18968b410bd498321ea7dea78fa4d46ad69a"
+      "revision": "1c47105a8ec77e0b5eeb25b0704080473aec3eaa"
     },
     "1441963965": {
       "name": "Garfield-kh/TinyAstral",
       "category": "机器人操作",
       "license": "Apache-2.0",
       "path": "projects/Garfield-kh/TinyAstral",
-      "revision": "131d2a902a0c14088508e557fa3c4be443de5af2"
+      "revision": "8ed991afdcd9896442d03568a4453a5f0ad39f28"
     },
     "1475064372": {
       "name": "nvtoan0201-swe/ai-table-tennis-robot",
@@ -62,14 +62,14 @@
       "category": "机器人学习",
       "license": "Apache-2.0",
       "path": "projects/FrederikHasecke/paraflex-gripper",
-      "revision": "1ab50db74763c2b00b6c58332df1f78316a91136"
+      "revision": "1f6a93697720b8a239140b998c061faa5455a0cc"
     },
     "1473702546": {
       "name": "AmirRoshankar/DeskBuddy",
       "category": "具身智能",
       "license": "Apache-2.0",
       "path": "projects/AmirRoshankar/DeskBuddy",
-      "revision": "49939bacc9fb8e3f2f5dbada9c906735bb59caad"
+      "revision": "dfdcf498e5562a54edf453628f04db78729d4f68"
     },
     "1355993677": {
       "name": "D-Robotics/robot-learning-platform",
@@ -97,7 +97,7 @@
       "category": "具身智能",
       "license": "Apache-2.0",
       "path": "projects/limxdynamics/limxdynamics",
-      "revision": "a3b059439e92b93040b4675750afced3ee5d3450"
+      "revision": "be324adda9aeaa62b35c2726d7feb7a087c7e730"
     },
     "1360788121": {
       "name": "Dr-SCV/GraspPanda",
@@ -111,14 +111,14 @@
       "category": "具身智能",
       "license": "GPL-3.0",
       "path": "projects/GrinZero/super-looi",
-      "revision": "4612f3b9975e486dccfdcb53666f9a76fd4dda95"
+      "revision": "5eefedb8701e2305956f466e61d0feef49dfa4ea"
     },
     "1481522889": {
       "name": "elanklatif-boop/howsure",
       "category": "机器人学习",
       "license": "MIT",
       "path": "projects/elanklatif-boop/howsure",
-      "revision": "fe32f2e48565c57cdabd267474ed3df2198b22bf"
+      "revision": "79ae5e5df36aafc0a41f90aa8e97be8eb0ae147b"
     },
     "1408984360": {
       "name": "Hoar012/FAR",
@@ -132,7 +132,7 @@
       "category": "机器人操作",
       "license": "MIT",
       "path": "projects/chang-xinhai/Awesome-Robot-Data-Engine",
-      "revision": "7aa49727bea99d84602a51b82abfcdea7ac07576"
+      "revision": "0a78cf3f0988e3dc211d8dee6072397261d17b36"
     },
     "1461714437": {
       "name": "ghadinehme/RoboBuilder",
@@ -146,28 +146,56 @@
       "category": "机器人学习",
       "license": "MIT",
       "path": "projects/studio-glhf/claim-ledger",
-      "revision": "591481438b80fbd677efcbd89613fdcf830fb6dc"
+      "revision": "02d1c58cd81c135efce495eb019440bdf0bf0bdc"
     },
     "1339829568": {
       "name": "openAMRobot/openamr-upperbody-sw",
       "category": "机器人操作",
       "license": "MIT",
       "path": "projects/openAMRobot/openamr-upperbody-sw",
-      "revision": "e7537f5b88b60f9971a635537f15682d931df418"
+      "revision": "24edb9e242f13ba43f7de9388262e9af881c8417"
     },
     "1282986613": {
       "name": "ai4s-research/awesome-vision-language-action",
       "category": "具身智能",
       "license": "MIT",
       "path": "projects/ai4s-research/awesome-vision-language-action",
-      "revision": "6cd9931cd7d6c43bab25b59833d9ea922335f6b0"
+      "revision": "5b9372e23d33329046c9ae23a9427450808a69df"
     },
     "1430336553": {
       "name": "josefchen/robot-wiki",
       "category": "机器人学习",
       "license": "MIT",
       "path": "projects/josefchen/robot-wiki",
-      "revision": "e0ab1bb3cc3aab9c671b3e66c48ec25387631e03"
+      "revision": "715cdd3b7179c236975aff1c035d2afadc2e00ce"
+    },
+    "1466782422": {
+      "name": "tahakocp/picovla",
+      "category": "机器人学习",
+      "license": "MIT",
+      "path": "projects/tahakocp/picovla",
+      "revision": "68d1ec484a4a06f30810f6b74ff053ca04c62bd2"
+    },
+    "1220137659": {
+      "name": "chang-xinhai/Awesome-Dexterous-Manipulation",
+      "category": "机器人操作",
+      "license": "MIT",
+      "path": "projects/chang-xinhai/Awesome-Dexterous-Manipulation",
+      "revision": "d458c6a128a0b71c5215b5aa53d36d04fdf9ec8d"
+    },
+    "1471470571": {
+      "name": "KarinaKKarinaK/robotics-hackathon-singapore",
+      "category": "机器人操作",
+      "license": "MIT",
+      "path": "projects/KarinaKKarinaK/robotics-hackathon-singapore",
+      "revision": "06fac6d2788c9ebf2f01c366e3c42861d3643610"
+    },
+    "1475279782": {
+      "name": "erliangao88-alt/new-photographs-familiar-destinations",
+      "category": "视觉导航",
+      "license": "MIT",
+      "path": "projects/erliangao88-alt/new-photographs-familiar-destinations",
+      "revision": "1b780ec0b1cf446720e6dbef90a3662cae19b1c8"
     }
   }
 }
