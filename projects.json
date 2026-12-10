@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-08",
+  "last_sync": "2026-12-10",
   "projects": {
     "520357130": {
       "name": "mani-skill/ManiSkill",
@@ -41,7 +41,7 @@
       "category": "具身智能",
       "license": "Apache-2.0",
       "path": "projects/tanbopiao/constraint-runtime",
-      "revision": "1c47105a8ec77e0b5eeb25b0704080473aec3eaa"
+      "revision": "63f1412241a0894f247998d8d57383e6f0863434"
     },
     "1441963965": {
       "name": "Garfield-kh/TinyAstral",
@@ -97,21 +97,21 @@
       "category": "具身智能",
       "license": "Apache-2.0",
       "path": "projects/limxdynamics/limxdynamics",
-      "revision": "be324adda9aeaa62b35c2726d7feb7a087c7e730"
+      "revision": "64fc0999e31147ab7d99f0b0295588b85eb446a3"
     },
     "1360788121": {
       "name": "Dr-SCV/GraspPanda",
       "category": "机器人操作",
       "license": "Apache-2.0",
       "path": "projects/Daeda1used/GraspPanda",
-      "revision": "4f33e6eff4547707ef90f82eba6b54d61b765bff"
+      "revision": "baa530052b5cecbf39db0a7645850cadbefe4925"
     },
     "1283241150": {
       "name": "GrinZero/super-looi",
       "category": "具身智能",
       "license": "GPL-3.0",
       "path": "projects/GrinZero/super-looi",
-      "revision": "5eefedb8701e2305956f466e61d0feef49dfa4ea"
+      "revision": "3153684c972a3c8fb36775921cdbab0205432e3b"
     },
     "1481522889": {
       "name": "elanklatif-boop/howsure",
@@ -132,7 +132,7 @@
       "category": "机器人操作",
       "license": "MIT",
       "path": "projects/chang-xinhai/Awesome-Robot-Data-Engine",
-      "revision": "0a78cf3f0988e3dc211d8dee6072397261d17b36"
+      "revision": "70d397e45cdd93589d4966cebcf3e0380662f10d"
     },
     "1461714437": {
       "name": "ghadinehme/RoboBuilder",
@@ -146,21 +146,21 @@
       "category": "机器人学习",
       "license": "MIT",
       "path": "projects/studio-glhf/claim-ledger",
-      "revision": "02d1c58cd81c135efce495eb019440bdf0bf0bdc"
+      "revision": "185c4c80562f0adad98861589b41c9c7c54a34c6"
     },
     "1339829568": {
       "name": "openAMRobot/openamr-upperbody-sw",
       "category": "机器人操作",
       "license": "MIT",
       "path": "projects/openAMRobot/openamr-upperbody-sw",
-      "revision": "24edb9e242f13ba43f7de9388262e9af881c8417"
+      "revision": "144950de92cf534127776d25fa65aecbb3e3ce01"
     },
     "1282986613": {
       "name": "ai4s-research/awesome-vision-language-action",
       "category": "具身智能",
       "license": "MIT",
       "path": "projects/ai4s-research/awesome-vision-language-action",
-      "revision": "5b9372e23d33329046c9ae23a9427450808a69df"
+      "revision": "1cca4e6f87f8b428d3058a6d725c5b24cc7e96c7"
     },
     "1430336553": {
       "name": "josefchen/robot-wiki",
@@ -184,11 +184,11 @@
       "revision": "d458c6a128a0b71c5215b5aa53d36d04fdf9ec8d"
     },
     "1471470571": {
-      "name": "KarinaKKarinaK/robotics-hackathon-singapore",
+      "name": "KarinaKKarinaK/argonomy",
       "category": "机器人操作",
       "license": "MIT",
       "path": "projects/KarinaKKarinaK/robotics-hackathon-singapore",
-      "revision": "06fac6d2788c9ebf2f01c366e3c42861d3643610"
+      "revision": "2a00fdd2a23d7868fa8b783fa7aa1ee2d477382b"
     },
     "1475279782": {
       "name": "erliangao88-alt/new-photographs-familiar-destinations",
@@ -196,6 +196,34 @@
       "license": "MIT",
       "path": "projects/erliangao88-alt/new-photographs-familiar-destinations",
       "revision": "1b780ec0b1cf446720e6dbef90a3662cae19b1c8"
+    },
+    "1442623323": {
+      "name": "ranpin/pi05-edge",
+      "category": "机器人操作",
+      "license": "MIT",
+      "path": "projects/ranpin/pi05-edge",
+      "revision": "539373859b86aa011c2ffa87c921f525bf07e4b2"
+    },
+    "1489003265": {
+      "name": "JerryPlain/DeepUS-Nav",
+      "category": "视觉导航",
+      "license": "MIT",
+      "path": "projects/JerryPlain/DeepUS-Nav",
+      "revision": "99941a1b0c31d0f9f698fa2bc08cbf725abc59aa"
+    },
+    "1473449134": {
+      "name": "nisaral/GazeMate",
+      "category": "具身智能",
+      "license": "MIT",
+      "path": "projects/nisaral/GazeMate",
+      "revision": "b8cd68c9dbf066e220748c60060b65f7f968c249"
+    },
+    "1431034897": {
+      "name": "drscaon/filaire",
+      "category": "机器人学习",
+      "license": "MIT",
+      "path": "projects/drscaon/filaire",
+      "revision": "e60907df2a8e8209bed4c44d706a9a9f582b4ac3"
     }
   }
 }

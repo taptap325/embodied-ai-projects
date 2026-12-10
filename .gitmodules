@@ -78,7 +78,19 @@
 	url = https://github.com/chang-xinhai/Awesome-Dexterous-Manipulation.git
 [submodule "repo-1471470571"]
 	path = projects/KarinaKKarinaK/robotics-hackathon-singapore
-	url = https://github.com/KarinaKKarinaK/robotics-hackathon-singapore.git
+	url = https://github.com/KarinaKKarinaK/argonomy.git
 [submodule "repo-1475279782"]
 	path = projects/erliangao88-alt/new-photographs-familiar-destinations
 	url = https://github.com/erliangao88-alt/new-photographs-familiar-destinations.git
+[submodule "repo-1442623323"]
+	path = projects/ranpin/pi05-edge
+	url = https://github.com/ranpin/pi05-edge.git
+[submodule "repo-1489003265"]
+	path = projects/JerryPlain/DeepUS-Nav
+	url = https://github.com/JerryPlain/DeepUS-Nav.git
+[submodule "repo-1473449134"]
+	path = projects/nisaral/GazeMate
+	url = https://github.com/nisaral/GazeMate.git
+[submodule "repo-1431034897"]
+	path = projects/drscaon/filaire
+	url = https://github.com/drscaon/filaire.git
