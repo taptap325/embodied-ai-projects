@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-10",
+  "last_sync": "2026-12-12",
   "projects": {
     "520357130": {
       "name": "mani-skill/ManiSkill",
@@ -41,7 +41,7 @@
       "category": "具身智能",
       "license": "Apache-2.0",
       "path": "projects/tanbopiao/constraint-runtime",
-      "revision": "63f1412241a0894f247998d8d57383e6f0863434"
+      "revision": "c6c466c2b9d74145e7a0899756cc51d922659917"
     },
     "1441963965": {
       "name": "Garfield-kh/TinyAstral",
@@ -76,7 +76,7 @@
       "category": "机器人学习",
       "license": "Apache-2.0",
       "path": "projects/D-Robotics/robot-learning-platform",
-      "revision": "d04e66e4875bbf431c42df76f514b26996aced18"
+      "revision": "04bca577e69d682e25009f76a636dcf2f899577f"
     },
     "1477284266": {
       "name": "radwamuhammad47/FactorDP",
@@ -97,14 +97,14 @@
       "category": "具身智能",
       "license": "Apache-2.0",
       "path": "projects/limxdynamics/limxdynamics",
-      "revision": "64fc0999e31147ab7d99f0b0295588b85eb446a3"
+      "revision": "ba623dd80b5eb0cba273ac81896276cf50a591c4"
     },
     "1360788121": {
       "name": "Dr-SCV/GraspPanda",
       "category": "机器人操作",
       "license": "Apache-2.0",
       "path": "projects/Daeda1used/GraspPanda",
-      "revision": "baa530052b5cecbf39db0a7645850cadbefe4925"
+      "revision": "e894b4a55a5fd5c773a729a1c3dcaae70a82c76d"
     },
     "1283241150": {
       "name": "GrinZero/super-looi",
@@ -132,7 +132,7 @@
       "category": "机器人操作",
       "license": "MIT",
       "path": "projects/chang-xinhai/Awesome-Robot-Data-Engine",
-      "revision": "70d397e45cdd93589d4966cebcf3e0380662f10d"
+      "revision": "bc199a2788495edb5c022f8791cfc13c571614c3"
     },
     "1461714437": {
       "name": "ghadinehme/RoboBuilder",
@@ -146,21 +146,21 @@
       "category": "机器人学习",
       "license": "MIT",
       "path": "projects/studio-glhf/claim-ledger",
-      "revision": "185c4c80562f0adad98861589b41c9c7c54a34c6"
+      "revision": "a65c87b406abf493314334f27c805bf1f4c50dc6"
     },
     "1339829568": {
       "name": "openAMRobot/openamr-upperbody-sw",
       "category": "机器人操作",
       "license": "MIT",
       "path": "projects/openAMRobot/openamr-upperbody-sw",
-      "revision": "144950de92cf534127776d25fa65aecbb3e3ce01"
+      "revision": "b650ad32765341f018623357a0501f7d150d8c33"
     },
     "1282986613": {
       "name": "ai4s-research/awesome-vision-language-action",
       "category": "具身智能",
       "license": "MIT",
       "path": "projects/ai4s-research/awesome-vision-language-action",
-      "revision": "1cca4e6f87f8b428d3058a6d725c5b24cc7e96c7"
+      "revision": "c17e60626c00b0997b3cbd46f755719b99b71ac5"
     },
     "1430336553": {
       "name": "josefchen/robot-wiki",
@@ -216,14 +216,42 @@
       "category": "具身智能",
       "license": "MIT",
       "path": "projects/nisaral/GazeMate",
-      "revision": "b8cd68c9dbf066e220748c60060b65f7f968c249"
+      "revision": "c144ee5843b665108ad6c469b6bda5cea96f3408"
     },
     "1431034897": {
       "name": "drscaon/filaire",
       "category": "机器人学习",
       "license": "MIT",
       "path": "projects/drscaon/filaire",
-      "revision": "e60907df2a8e8209bed4c44d706a9a9f582b4ac3"
+      "revision": "068ad5dea17e4237ce0d7588a2fbd63b924125fa"
+    },
+    "1082733610": {
+      "name": "DexForce/EmbodiChain",
+      "category": "机器人学习",
+      "license": "Apache-2.0",
+      "path": "projects/DexForce/EmbodiChain",
+      "revision": "2f97d4982a44650ce290b2aa13b1625903dc9195"
+    },
+    "1162539348": {
+      "name": "brianzhibo-design/RealWorldClaw",
+      "category": "机器人学习",
+      "license": "Apache-2.0",
+      "path": "projects/brianzhibo-design/RealWorldClaw",
+      "revision": "c0223482169f595c96348db0da70798a9265916b"
+    },
+    "949984901": {
+      "name": "wadeKeith/Awesome-Embodied-AI",
+      "category": "机器人操作",
+      "license": "MIT",
+      "path": "projects/wadeKeith/Awesome-Embodied-AI",
+      "revision": "eb7eda3de68a0e3e05f4540b85a33f08dc46946b"
+    },
+    "1257863851": {
+      "name": "provael/provael",
+      "category": "机器人学习",
+      "license": "Apache-2.0",
+      "path": "projects/provael/provael",
+      "revision": "a664865f124a0d3cb6f90c2638454dd79d3fdd0c"
     }
   }
 }

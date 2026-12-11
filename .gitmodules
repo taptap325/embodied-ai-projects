@@ -94,3 +94,15 @@
 [submodule "repo-1431034897"]
 	path = projects/drscaon/filaire
 	url = https://github.com/drscaon/filaire.git
+[submodule "repo-1082733610"]
+	path = projects/DexForce/EmbodiChain
+	url = https://github.com/DexForce/EmbodiChain.git
+[submodule "repo-1162539348"]
+	path = projects/brianzhibo-design/RealWorldClaw
+	url = https://github.com/brianzhibo-design/RealWorldClaw.git
+[submodule "repo-949984901"]
+	path = projects/wadeKeith/Awesome-Embodied-AI
+	url = https://github.com/wadeKeith/Awesome-Embodied-AI.git
+[submodule "repo-1257863851"]
+	path = projects/provael/provael
+	url = https://github.com/provael/provael.git
