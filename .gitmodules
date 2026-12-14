@@ -106,3 +106,15 @@
 [submodule "repo-1257863851"]
 	path = projects/provael/provael
 	url = https://github.com/provael/provael.git
+[submodule "repo-1366909430"]
+	path = projects/arpitg1304/armature
+	url = https://github.com/arpitg1304/armature.git
+[submodule "repo-1262027955"]
+	path = projects/OpenDriveLab/RoboNaldo
+	url = https://github.com/OpenDriveLab/RoboNaldo.git
+[submodule "repo-1376370948"]
+	path = projects/manfromnowhere143/nisayon
+	url = https://github.com/manfromnowhere143/nisayon.git
+[submodule "repo-1428577224"]
+	path = projects/CrepuscularIRIS/Embodied-Harness-Daily
+	url = https://github.com/CrepuscularIRIS/Embodied-Harness-Daily.git

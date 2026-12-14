@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-12",
+  "last_sync": "2026-12-14",
   "projects": {
     "520357130": {
       "name": "mani-skill/ManiSkill",
@@ -41,7 +41,7 @@
       "category": "具身智能",
       "license": "Apache-2.0",
       "path": "projects/tanbopiao/constraint-runtime",
-      "revision": "c6c466c2b9d74145e7a0899756cc51d922659917"
+      "revision": "ee5d3ddf34794677c5821dc58785dc8bc1dc8733"
     },
     "1441963965": {
       "name": "Garfield-kh/TinyAstral",
@@ -76,7 +76,7 @@
       "category": "机器人学习",
       "license": "Apache-2.0",
       "path": "projects/D-Robotics/robot-learning-platform",
-      "revision": "04bca577e69d682e25009f76a636dcf2f899577f"
+      "revision": "6d9efc4b95484c8b45fe6a5942d8bd81b8beebca"
     },
     "1477284266": {
       "name": "radwamuhammad47/FactorDP",
@@ -97,28 +97,28 @@
       "category": "具身智能",
       "license": "Apache-2.0",
       "path": "projects/limxdynamics/limxdynamics",
-      "revision": "ba623dd80b5eb0cba273ac81896276cf50a591c4"
+      "revision": "2326758825bcafcec06bc5c76669bd6a21c93f60"
     },
     "1360788121": {
       "name": "Dr-SCV/GraspPanda",
       "category": "机器人操作",
       "license": "Apache-2.0",
       "path": "projects/Daeda1used/GraspPanda",
-      "revision": "e894b4a55a5fd5c773a729a1c3dcaae70a82c76d"
+      "revision": "5bd0781c104161ff4f255f9e87863ae642119bd3"
     },
     "1283241150": {
       "name": "GrinZero/super-looi",
       "category": "具身智能",
       "license": "GPL-3.0",
       "path": "projects/GrinZero/super-looi",
-      "revision": "3153684c972a3c8fb36775921cdbab0205432e3b"
+      "revision": "b49f6f7eb686637731121743bb27fa60d229eeb3"
     },
     "1481522889": {
       "name": "elanklatif-boop/howsure",
       "category": "机器人学习",
       "license": "MIT",
       "path": "projects/elanklatif-boop/howsure",
-      "revision": "79ae5e5df36aafc0a41f90aa8e97be8eb0ae147b"
+      "revision": "074fec600b7bbd2cc65e96a5326332091207d9a5"
     },
     "1408984360": {
       "name": "Hoar012/FAR",
@@ -132,7 +132,7 @@
       "category": "机器人操作",
       "license": "MIT",
       "path": "projects/chang-xinhai/Awesome-Robot-Data-Engine",
-      "revision": "bc199a2788495edb5c022f8791cfc13c571614c3"
+      "revision": "8b621accc0276aa030f798ba3faf006d58c40fb6"
     },
     "1461714437": {
       "name": "ghadinehme/RoboBuilder",
@@ -146,35 +146,35 @@
       "category": "机器人学习",
       "license": "MIT",
       "path": "projects/studio-glhf/claim-ledger",
-      "revision": "a65c87b406abf493314334f27c805bf1f4c50dc6"
+      "revision": "97b87a02e40504959a449895ac711beedc88ab2b"
     },
     "1339829568": {
       "name": "openAMRobot/openamr-upperbody-sw",
       "category": "机器人操作",
       "license": "MIT",
       "path": "projects/openAMRobot/openamr-upperbody-sw",
-      "revision": "b650ad32765341f018623357a0501f7d150d8c33"
+      "revision": "c63dbb061875cc3b9de290d61d74998da2f475dd"
     },
     "1282986613": {
       "name": "ai4s-research/awesome-vision-language-action",
       "category": "具身智能",
       "license": "MIT",
       "path": "projects/ai4s-research/awesome-vision-language-action",
-      "revision": "c17e60626c00b0997b3cbd46f755719b99b71ac5"
+      "revision": "8360012fc4e8df95d5bd6e4faa1970181eef789d"
     },
     "1430336553": {
       "name": "josefchen/robot-wiki",
       "category": "机器人学习",
       "license": "MIT",
       "path": "projects/josefchen/robot-wiki",
-      "revision": "715cdd3b7179c236975aff1c035d2afadc2e00ce"
+      "revision": "93ee9876e02ec4d9d2e46f2bce67c7b39aec5123"
     },
     "1466782422": {
       "name": "tahakocp/picovla",
       "category": "机器人学习",
       "license": "MIT",
       "path": "projects/tahakocp/picovla",
-      "revision": "68d1ec484a4a06f30810f6b74ff053ca04c62bd2"
+      "revision": "71bdbccd23a24ebbea5df327d823fa88470b7714"
     },
     "1220137659": {
       "name": "chang-xinhai/Awesome-Dexterous-Manipulation",
@@ -216,7 +216,7 @@
       "category": "具身智能",
       "license": "MIT",
       "path": "projects/nisaral/GazeMate",
-      "revision": "c144ee5843b665108ad6c469b6bda5cea96f3408"
+      "revision": "b136ebf40f210bafcd1c17f375ba08a679554e2f"
     },
     "1431034897": {
       "name": "drscaon/filaire",
@@ -230,28 +230,56 @@
       "category": "机器人学习",
       "license": "Apache-2.0",
       "path": "projects/DexForce/EmbodiChain",
-      "revision": "2f97d4982a44650ce290b2aa13b1625903dc9195"
+      "revision": "f9267b03e10cf044f5dbe3329415b8c9adc36c4c"
     },
     "1162539348": {
       "name": "brianzhibo-design/RealWorldClaw",
       "category": "机器人学习",
       "license": "Apache-2.0",
       "path": "projects/brianzhibo-design/RealWorldClaw",
-      "revision": "c0223482169f595c96348db0da70798a9265916b"
+      "revision": "674aa881c258b4684b87a903ed4e0bfbe54e69fd"
     },
     "949984901": {
       "name": "wadeKeith/Awesome-Embodied-AI",
       "category": "机器人操作",
       "license": "MIT",
       "path": "projects/wadeKeith/Awesome-Embodied-AI",
-      "revision": "eb7eda3de68a0e3e05f4540b85a33f08dc46946b"
+      "revision": "887482f6419096e72d04a3b448cbd0ccb60751de"
     },
     "1257863851": {
       "name": "provael/provael",
       "category": "机器人学习",
       "license": "Apache-2.0",
       "path": "projects/provael/provael",
-      "revision": "a664865f124a0d3cb6f90c2638454dd79d3fdd0c"
+      "revision": "de2a12a384f8910cef335fd17b04b47ae143b354"
+    },
+    "1366909430": {
+      "name": "arpitg1304/armature",
+      "category": "机器人学习",
+      "license": "GPL-3.0",
+      "path": "projects/arpitg1304/armature",
+      "revision": "214dbd4a999ffe721fe11532674d932a03bea60b"
+    },
+    "1262027955": {
+      "name": "OpenDriveLab/RoboNaldo",
+      "category": "机器人学习",
+      "license": "MIT",
+      "path": "projects/OpenDriveLab/RoboNaldo",
+      "revision": "d1adf22bbe199a8763c95310751582ea90e538b8"
+    },
+    "1376370948": {
+      "name": "manfromnowhere143/nisayon",
+      "category": "机器人学习",
+      "license": "Apache-2.0",
+      "path": "projects/manfromnowhere143/nisayon",
+      "revision": "c5437aa416b0b2928069ca64193c19f86275d4c1"
+    },
+    "1428577224": {
+      "name": "CrepuscularIRIS/Embodied-Harness-Daily",
+      "category": "机器人操作",
+      "license": "MIT",
+      "path": "projects/CrepuscularIRIS/Embodied-Harness-Daily",
+      "revision": "cd6568dec7443b1fb3c9701d363b6f53f31e48a9"
     }
   }
 }
