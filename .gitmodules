@@ -118,3 +118,15 @@
 [submodule "repo-1428577224"]
 	path = projects/CrepuscularIRIS/Embodied-Harness-Daily
 	url = https://github.com/CrepuscularIRIS/Embodied-Harness-Daily.git
+[submodule "repo-1498183457"]
+	path = projects/ShengqianChen/Skydive-Humanoid
+	url = https://github.com/ShengqianChen/Skydive-Humanoid.git
+[submodule "repo-1330432357"]
+	path = projects/sakshi79/robomimic2d
+	url = https://github.com/sakshi79/robomimic2d.git
+[submodule "repo-1493684351"]
+	path = projects/enkerewpo/EmbodiedOSWorld
+	url = https://github.com/enkerewpo/EmbodiedOSWorld.git
+[submodule "repo-1498305542"]
+	path = projects/YoungShip/micromani-trt-deploy
+	url = https://github.com/YoungShip/micromani-trt-deploy.git
