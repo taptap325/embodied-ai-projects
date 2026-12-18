@@ -130,3 +130,15 @@
 [submodule "repo-1498305542"]
 	path = projects/YoungShip/micromani-trt-deploy
 	url = https://github.com/YoungShip/micromani-trt-deploy.git
+[submodule "repo-1498848217"]
+	path = projects/guma-robots/unitree-used-inspection-cli
+	url = https://github.com/guma-robots/unitree-used-inspection-cli.git
+[submodule "repo-1501637519"]
+	path = projects/chuanfeng-he/vla-governor
+	url = https://github.com/chuanfeng-he/vla-governor.git
+[submodule "repo-1467654135"]
+	path = projects/deng-zian/GenPA
+	url = https://github.com/deng-zian/GenPA.git
+[submodule "repo-1499009210"]
+	path = projects/guma-robots/unitree-cyclonedds-doctor
+	url = https://github.com/guma-robots/unitree-cyclonedds-doctor.git
