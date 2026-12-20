@@ -142,3 +142,15 @@
 [submodule "repo-1499009210"]
 	path = projects/guma-robots/unitree-cyclonedds-doctor
 	url = https://github.com/guma-robots/unitree-cyclonedds-doctor.git
+[submodule "repo-1234486953"]
+	path = projects/embodied-ai-nexus/Eden
+	url = https://github.com/embodied-ai-nexus/Eden.git
+[submodule "repo-1180802495"]
+	path = projects/zd87pl/loci-db
+	url = https://github.com/zd87pl/loci-db.git
+[submodule "repo-1450003692"]
+	path = projects/google-research/x-as-policies
+	url = https://github.com/google-research/x-as-policies.git
+[submodule "repo-1503025860"]
+	path = projects/hsiangchihchen/sidewalk-robot-navigation
+	url = https://github.com/hsiangchihchen/sidewalk-robot-navigation.git
