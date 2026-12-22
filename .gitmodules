@@ -154,3 +154,15 @@
 [submodule "repo-1503025860"]
 	path = projects/hsiangchihchen/sidewalk-robot-navigation
 	url = https://github.com/hsiangchihchen/sidewalk-robot-navigation.git
+[submodule "repo-1506628678"]
+	path = projects/rizamohamedt/kinetic
+	url = https://github.com/rizamohamedt/kinetic.git
+[submodule "repo-1504105900"]
+	path = projects/AtuyNee/live-executor
+	url = https://github.com/AtuyNee/live-executor.git
+[submodule "repo-1504825488"]
+	path = projects/Exokern/birch
+	url = https://github.com/Exokern/birch.git
+[submodule "repo-1322646075"]
+	path = projects/cn-ryw/Diff-WorldFly
+	url = https://github.com/cn-ryw/Diff-WorldFly.git
