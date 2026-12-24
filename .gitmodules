@@ -165,4 +165,16 @@
 	url = https://github.com/Exokern/birch.git
 [submodule "repo-1322646075"]
 	path = projects/cn-ryw/Diff-WorldFly
-	url = https://github.com/cn-ryw/Diff-WorldFly.git
+	url = https://github.com/DifferentialRobotics/Diff-WorldFly.git
+[submodule "repo-1501703799"]
+	path = projects/WURO-AI/WorldRUA
+	url = https://github.com/WURO-AI/WorldRUA.git
+[submodule "repo-1508560026"]
+	path = projects/IamTian-Zi/MushroomNet
+	url = https://github.com/IamTian-Zi/MushroomNet.git
+[submodule "repo-1501177436"]
+	path = projects/guma-robots/unitree-dex3-grasp-force-envelope-calc
+	url = https://github.com/guma-robots/unitree-dex3-grasp-force-envelope-calc.git
+[submodule "repo-1366376043"]
+	path = projects/biuboomc/Multivac-RSI
+	url = https://github.com/biuboomc/Multivac-RSI.git
