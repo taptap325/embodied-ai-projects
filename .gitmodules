@@ -178,3 +178,15 @@
 [submodule "repo-1366376043"]
 	path = projects/biuboomc/Multivac-RSI
 	url = https://github.com/biuboomc/Multivac-RSI.git
+[submodule "repo-1509873599"]
+	path = projects/Mosi-AI/MirrorLife
+	url = https://github.com/Mosi-AI/MirrorLife.git
+[submodule "repo-1509202699"]
+	path = projects/ganatrask/SkiLab
+	url = https://github.com/ganatrask/SkiLab.git
+[submodule "repo-1504058215"]
+	path = projects/TarunTomar122/open-pi
+	url = https://github.com/TarunTomar122/open-pi.git
+[submodule "repo-1508594540"]
+	path = projects/JohnScheuer/kinetra
+	url = https://github.com/JohnScheuer/kinetra.git
