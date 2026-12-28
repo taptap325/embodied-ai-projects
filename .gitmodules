@@ -190,3 +190,15 @@
 [submodule "repo-1508594540"]
 	path = projects/JohnScheuer/kinetra
 	url = https://github.com/JohnScheuer/kinetra.git
+[submodule "repo-1409774519"]
+	path = projects/DexForce/UNITAS
+	url = https://github.com/DexForce/UNITAS.git
+[submodule "repo-1514706991"]
+	path = projects/Scientist-dao/AgriVLA-Nav
+	url = https://github.com/Scientist-dao/AgriVLA-Nav.git
+[submodule "repo-1508510992"]
+	path = projects/Littleor/RUA-Leaderboards
+	url = https://github.com/Littleor/RUA-Leaderboards.git
+[submodule "repo-1214774113"]
+	path = projects/chang-xinhai/Awesome-UMI
+	url = https://github.com/chang-xinhai/Awesome-UMI.git
