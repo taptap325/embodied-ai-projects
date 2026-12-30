@@ -202,3 +202,15 @@
 [submodule "repo-1214774113"]
 	path = projects/chang-xinhai/Awesome-UMI
 	url = https://github.com/chang-xinhai/Awesome-UMI.git
+[submodule "repo-1514913165"]
+	path = projects/chenkangjie1123/Instant-RUA
+	url = https://github.com/chenkangjie1123/Instant-RUA.git
+[submodule "repo-1517580390"]
+	path = projects/JerryPlain/FailForward
+	url = https://github.com/JerryPlain/FailForward.git
+[submodule "repo-1259624583"]
+	path = projects/autonomous-ai/physical-ai
+	url = https://github.com/autonomous-ai/physical-ai.git
+[submodule "repo-1429128417"]
+	path = projects/Abdullah-Muz/polypanda
+	url = https://github.com/Abdullah-Muz/polypanda.git
