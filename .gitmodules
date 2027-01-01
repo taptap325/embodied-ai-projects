@@ -207,10 +207,22 @@
 	url = https://github.com/chenkangjie1123/Instant-RUA.git
 [submodule "repo-1517580390"]
 	path = projects/JerryPlain/FailForward
-	url = https://github.com/JerryPlain/FailForward.git
+	url = https://github.com/JerryPlain/ExploreToImprove.git
 [submodule "repo-1259624583"]
 	path = projects/autonomous-ai/physical-ai
 	url = https://github.com/autonomous-ai/physical-ai.git
 [submodule "repo-1429128417"]
 	path = projects/Abdullah-Muz/polypanda
 	url = https://github.com/Abdullah-Muz/polypanda.git
+[submodule "repo-1467492388"]
+	path = projects/hashb/vegam
+	url = https://github.com/hashb/vegam.git
+[submodule "repo-1518221476"]
+	path = projects/primorLee/Game2Sim
+	url = https://github.com/primorLee/Game2Sim.git
+[submodule "repo-1518774451"]
+	path = projects/tantansir/policy-golf
+	url = https://github.com/tantansir/policy-golf.git
+[submodule "repo-1487965776"]
+	path = projects/CLICKPCLICK/modo-sim
+	url = https://github.com/CLICKPCLICK/modo-sim.git
